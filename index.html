@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Répartition des ménages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">🏠</div>
+            <div class="loader-text">Chargement<span class="dots"></span></div>
+        </div>
+    </div>
+
+    <!-- Contenu principal -->
+    <div id="content" style="display: none;">
+        <h2>Répartition des ménages entre agents</h2>
+
+        <div class="card">
+            <p>👩‍💼 Entrez le nom de chaque agent :</p>
+            <div id="agents-inputs">
+                <input type="text" id="agent1" placeholder="Nom Agent 1">
+                <input type="text" id="agent2" placeholder="Nom Agent 2">
+                <input type="text" id="agent3" placeholder="Nom Agent 3">
+            </div>
+
+            <p>🏠 Entrez le nombre de personnes dans chaque ménage :</p>
+            <div id="inputs"></div>
+
+            <button id="repartirBtn">Faire la répartition</button>
+        </div>
+
+        <div id="resultat" class="result" style="display:none;"></div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
